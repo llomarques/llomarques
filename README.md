@@ -31,7 +31,6 @@ Ao longo dos meus estudos, tenho tido contato com:
 Alguns dos projetos que fazem parte da minha trajetória:
 
 * **SnapLock** — projeto desenvolvido durante meus estudos.
-* **Meu Servidor Web** — projeto relacionado ao desenvolvimento web.
 * **Cantina** — aplicação desenvolvida em C#.
 * **APIAlunos** — projeto envolvendo JavaScript e desenvolvimento de API.
 
