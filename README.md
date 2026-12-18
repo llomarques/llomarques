@@ -30,7 +30,7 @@ Ao longo dos meus estudos, tenho tido contato com:
 
 Alguns dos projetos que fazem parte da minha trajetória:
 
-* **SnapLock** — projeto desenvolvido durante meus estudos.
+* **SnapLock** — projeto de TCC desenvolvido durante meus estudos.
 * **Cantina** — aplicação desenvolvida em C#.
 * **APIAlunos** — projeto envolvendo JavaScript e desenvolvimento de API.
 
