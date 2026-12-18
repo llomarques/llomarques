@@ -1,6 +1,6 @@
 # Eu sou a Lorena 👋
 
-🎓 Estudante de programação e tecnologia
+🎓 Técnica em Desenvolvimento de Sistemas
 💻 Explorando diferentes áreas do desenvolvimento de software
 📚 Aprendendo na prática por meio de projetos acadêmicos e pessoais
 
